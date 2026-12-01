@@ -1,0 +1,10 @@
+.status {
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  gap: 16px;
+  min-height: 86px;
+  color: #505050;
+  font-size: 17px;
+  line-height: 1.5;
+}

@@ -1,0 +1,43 @@
+.banner {
+  border-radius: 12px;
+  background: linear-gradient(108deg, #0b710b, #393);
+  color: #fff;
+  padding: clamp(20px, 2.23vw, 32px) clamp(20px, 2.23vw, 32px) 0;
+  overflow: hidden;
+}
+.banner h2 {
+  text-align: center;
+}
+.content {
+  display: grid;
+  grid-template-columns: minmax(0, 748fr) minmax(0, 516fr);
+  gap: var(--gap);
+  padding-top: 24px;
+  align-items: end;
+}
+.picture {
+  width: 100%;
+  height: clamp(265px, 25vw, 360px);
+  object-fit: cover;
+  object-position: center bottom;
+}
+.form {
+  padding-block: 32px;
+  align-self: center;
+}
+@media (max-width: 760px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .form {
+    grid-row: 1;
+    padding-block: 0;
+  }
+  .picture {
+    height: auto;
+    max-height: 240px;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,47 @@
+.button {
+  display: inline-flex;
+  min-height: 58px;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: clamp(16px, 1.39vw, 20px);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+.primary {
+  background: var(--green);
+  color: #fff;
+}
+.light {
+  background: #fff;
+  color: var(--text);
+}
+.button:hover:not(:disabled):not(.confirmed) {
+  background: var(--dark);
+  color: #fff;
+}
+.button:disabled {
+  opacity: 0.65;
+}
+.light:disabled {
+  background: var(--surface);
+  opacity: 1;
+}
+.confirmed,
+.confirmed:disabled {
+  opacity: 1;
+  color: var(--text);
+  background: #fff;
+  border-color: var(--text);
+}
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

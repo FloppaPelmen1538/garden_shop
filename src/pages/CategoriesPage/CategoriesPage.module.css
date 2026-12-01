@@ -1,0 +1,10 @@
+.content {
+  display: grid;
+  gap: clamp(24px, 2.78vw, 40px);
+}
+@media (min-width: 1100px) {
+  .content {
+    min-height: 528px;
+    align-content: start;
+  }
+}

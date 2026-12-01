@@ -1,0 +1,32 @@
+.price,
+.large {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 16px;
+  row-gap: 4px;
+}
+.price strong {
+  font-size: clamp(23px, 2.78vw, 40px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+.price del {
+  font-size: clamp(14px, 1.39vw, 20px);
+}
+.large {
+  column-gap: var(--gap);
+}
+.large strong {
+  font-size: var(--heading-size);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.large del {
+  font-size: clamp(22px, 2.78vw, 40px);
+}
+.price del,
+.large del {
+  color: #707070;
+  font-weight: 500;
+}

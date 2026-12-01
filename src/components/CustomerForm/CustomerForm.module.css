@@ -1,0 +1,54 @@
+.form {
+  display: grid;
+  gap: clamp(16px, 2.23vw, 32px);
+}
+.fields {
+  display: grid;
+  gap: 16px;
+}
+.field {
+  display: grid;
+  gap: 4px;
+}
+.field input {
+  width: 100%;
+  min-height: 58px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px clamp(14px, 2.23vw, 32px);
+  font-size: clamp(16px, 1.39vw, 20px);
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--text);
+  background: #fff;
+}
+.field input::placeholder {
+  color: #707070;
+  opacity: 1;
+}
+.promo .field input {
+  color: #fff;
+  border-color: #fff;
+  background: transparent;
+}
+.promo .field input::placeholder {
+  color: #fff;
+}
+.promo .field input:focus-visible {
+  outline-color: #fff;
+}
+.error {
+  color: #9c2828;
+  font-size: 14px;
+  font-weight: 600;
+}
+.promo .error {
+  color: #fff0e7;
+}
+.standard .field input[aria-invalid='true'] {
+  border-color: #9c2828;
+}
+.promo .field input[aria-invalid='true'] {
+  border-color: #ffcabb;
+  box-shadow: inset 0 0 0 1px #ffcabb;
+}

@@ -1,0 +1,51 @@
+.hero {
+  min-height: clamp(440px, 41.67vw, 600px);
+  color: #fff;
+  background:
+    linear-gradient(#0006, #0006),
+    url('../../assets/images/garden-hero.webp') center 64% / cover no-repeat,
+    #384237;
+}
+.heroContent {
+  padding-top: var(--section);
+  padding-bottom: 48px;
+}
+.hero h1 {
+  font-size: clamp(48px, 6.67vw, 96px);
+  font-weight: 700;
+  line-height: 1.1;
+  max-width: 1320px;
+}
+.heroButton {
+  min-width: 218px;
+  margin-top: clamp(24px, 2.78vw, 40px);
+}
+.sections {
+  display: grid;
+  gap: var(--section);
+  padding-top: var(--section);
+}
+.section {
+  display: grid;
+  gap: clamp(24px, 2.78vw, 40px);
+}
+@media (min-width: 1100px) {
+  .sections > section:first-child {
+    min-height: 528px;
+    align-content: start;
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    min-height: 420px;
+  }
+  .hero h1 {
+    font-size: clamp(36px, 7.6vw, 60px);
+  }
+  .heroBreak {
+    display: none;
+  }
+  .heroButton {
+    min-width: 160px;
+  }
+}
